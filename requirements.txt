@@ -1,0 +1,7 @@
+mcp
+requests>=2.28.0
+requests-cache
+retry-requests
+httpx>=0.24.0
+beautifulsoup4
+html2text
